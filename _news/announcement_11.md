@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-New [preprint]() (joint work with [Guillaume Braun](https://glmbraun.github.io/) and [Masaaki Imaizumi](https://sites.google.com/view/mimaizumi/)) is out on arXiv!
+New [preprint](https://arxiv.org/abs/2611.08794v1) (joint work with [Guillaume Braun](https://glmbraun.github.io/) and [Masaaki Imaizumi](https://sites.google.com/view/mimaizumi/)) is out on arXiv!
